@@ -1,6 +1,6 @@
 ```
 sudo apt-get update && sudo apt-get upgrade
-sudo apt-get install screen vim supervisor fail2ban openvpn libffi-dev git
+sudo apt-get install screen vim supervisor fail2ban openvpn  git libssl-dev libffi-dev python-openssl python-bottle python-pip python-serial
 
 git clone https://github.com/realms-team/solmanager/
 cd solmanager
