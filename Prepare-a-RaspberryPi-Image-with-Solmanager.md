@@ -1,3 +1,6 @@
+Use the Ansible recipe: https://gist.github.com/keomabrun/5b428d483e2b6914c6cfc5e4285eae7a
+
+or manually:
 ```
 sudo apt-get update && sudo apt-get upgrade
 sudo apt-get install screen vim supervisor fail2ban openvpn  git libssl-dev libffi-dev python-openssl python-bottle python-pip python-serial
