@@ -18,6 +18,7 @@ cd sol
 git fetch --tags
 latestTag=$(git describe --tags `git rev-list --tags --max-count=1`)
 git checkout $latestTag
+sudo pip install -r requirements.txt
 
 cd
 git clone https://github.com/dustcloud/smartmeshsdk
