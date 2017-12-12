@@ -2,7 +2,7 @@ Use the Ansible recipe: https://gist.github.com/keomabrun/5b428d483e2b6914c6cfc5
 
 or manually:
 ```
-sudo apt-get update && sudo apt-get upgrade
+sudo apt-get update && sudo apt-get upgrade -y
 sudo apt-get install screen vim supervisor fail2ban openvpn  git libssl-dev libffi-dev python-openssl python-bottle python-pip python-serial
 
 git clone https://github.com/realms-team/solmanager/
