@@ -27,7 +27,13 @@ git fetch --tags
 latestTag=$(git describe --tags `git rev-list --tags --max-count=1`)
 git checkout $latestTag
 
-sudo dpkg-reconfigure locales
+cd
+cd solmanager
+openssl genrsa -out solmanager.ppk 1024
+openssl req -new -x509 -key solmanager.ppk -out solmanager.cert -days 1825 -subj "/C=US/ST=CAL/L=Berkeley/O=University/OU=Realms/CN=raspberry"
+
+sudo cp supervisord.conf.sample /etc/supervisor/conf.d/solmanager.conf
+sudo sed 's@#SOL_MANAGER_PATH@'"$HOME"\/solmanager'@' -i /etc/supervisor/conf.d/solmanager.conf
 ```
 
 Then:
