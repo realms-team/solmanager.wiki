@@ -53,9 +53,3 @@ sudo sed 's/#Port 22/Port 2210/g' -i /etc/ssh/sshd_config
 sudo sed 's/#PasswordAuthentication yes/PasswordAuthentication no/g' -i /etc/ssh/sshd_config
 
 ```
-
-## Minimal Security
-- change default password for user 'pi' to something complicated (`$passwd`)
-- place ssh public keys in `/home/pi/.ssh/authorized_keys`
-- disable authentication by password (`/etc/ssh/sshd_config` -> `PasswordAuthentication no`)
-- change ssh port to 2210 (`/etc/ssh/sshd_config`)
