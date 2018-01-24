@@ -1,6 +1,18 @@
-Use the Ansible recipe: https://gist.github.com/keomabrun/5b428d483e2b6914c6cfc5e4285eae7a
+## Ansible Install
+Install and configure [Ansible](https://www.ansible.com/) with a host called `raspberry` and then:
+```
+wget https://gist.github.com/keomabrun/5b428d483e2b6914c6cfc5e4285eae7a
+ansible-playbook solmanager.yml 
+```
 
-or manually:
+## SH install
+```
+wget https://gist.github.com/keomabrun/03345c27f8db15fc6669679543fbd3cb
+chmod +x solmanager_install.sh
+./solmanager_install.sh
+```
+
+## Manual Install:
 ```
 sudo apt-get update && sudo apt-get upgrade -y
 sudo apt-get install screen vim supervisor fail2ban openvpn  git libssl-dev libffi-dev python-openssl python-bottle python-pip python-serial -y
@@ -36,7 +48,7 @@ sudo cp supervisord.conf.sample /etc/supervisor/conf.d/solmanager.conf
 sudo sed 's@#SOL_MANAGER_PATH@'"$HOME"\/solmanager'@' -i /etc/supervisor/conf.d/solmanager.conf
 ```
 
-Then:
+## Minimal Security
 - change default password for user 'pi' to something complicated (`$passwd`)
 - place ssh public keys in `/home/pi/.ssh/authorized_keys`
 - disable authentication by password (`/etc/ssh/sshd_config` -> `PasswordAuthentication no`)
